@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now | Haider FBR & Tax Consultants</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">H</span>
+            <span>Haider <small>FBR & Tax Consultants</small></span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="apply.html" class="active">Apply Now</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="contact.html" class="btn btn-gold nav-cta">Contact Us</a>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <p class="eyebrow">GET STARTED</p>
+        <h1>Apply for Our Services</h1>
+        <p>Tell us what service you need. Our team can follow up using your contact details.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container form-layout">
+
+        <div class="form-info">
+            <p class="eyebrow">APPLICATION PROCESS</p>
+            <h2>How Can We Help You?</h2>
+            <p>
+                Fill out the inquiry form with your basic details
+                and select the service you are interested in.
+            </p>
+
+            <div class="info-point">
+                <span>01</span>
+                <div>
+                    <h3>Submit Your Inquiry</h3>
+                    <p>Tell us which service you need.</p>
+                </div>
+            </div>
+
+            <div class="info-point">
+                <span>02</span>
+                <div>
+                    <h3>Initial Discussion</h3>
+                    <p>Discuss your requirements with the consultant.</p>
+                </div>
+            </div>
+
+            <div class="info-point">
+                <span>03</span>
+                <div>
+                    <h3>Next Steps</h3>
+                    <p>Confirm the process and required documents.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="application-card">
+            <h2>Application Form</h2>
+            <p class="form-subtitle">Please enter your details below.</p>
+
+            <form id="applicationForm">
+
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+
+                <label for="city">City *</label>
+                <input type="text" id="city" name="city" placeholder="Enter your city" required>
+
+                <label for="service">Select Required Service *</label>
+                <select id="service" name="service" required>
+                    <option value="">Choose a service</option>
+                    <option>Web Development</option>
+                    <option>SECP Registration</option>
+                    <option>Import Export</option>
+                    <option>NTN Registration</option>
+                    <option>STRN Registration</option>
+                    <option>Income Tax Return</option>
+                    <option>Sales Tax Return</option>
+                    <option>PRA Registration</option>
+                    <option>PRA Tax Returns</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Briefly describe your requirements"></textarea>
+
+                <p class="privacy-note">
+                    Please do not enter your CNIC number, passwords,
+                    bank details or other sensitive personal information here.
+                </p>
+
+                <button type="submit" class="btn btn-blue form-submit">
+                    Submit Inquiry →
+                </button>
+
+                <p id="formMessage" class="form-message" role="status"></p>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <a href="index.html" class="brand">
+                <span class="brand-mark">H</span>
+                <span>Haider <small>FBR & Tax Consultants</small></span>
+            </a>
+            <p>Professional assistance for tax, registration and business services.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+        </div>
+        <div>
+            <h3>Get Started</h3>
+            <a href="apply.html">Apply Now</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </div>
+    <div class="container copyright">
+        <p>© 2026 Haider FBR & Tax Consultants. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
